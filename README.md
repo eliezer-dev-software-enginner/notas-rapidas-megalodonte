@@ -8,7 +8,7 @@ lists the supported component types, bindings and platform-specific properties.
 
 ## Build and run
 
-Install JDK 25 and Android SDK Platform 35. This project also requires local
+Install JDK 17 and Android SDK Platform 35. This project also requires local
 checkouts of `megalodonte-android`, `megalodonte-core`, `megalodonte-theme`,
 and `megalodonte-reactivity-portable`. Set `MEGALODONTE_ANDROID_HOME` to the
 `megalodonte-android` checkout. Place the three other checkouts in a
